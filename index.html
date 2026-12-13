@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ahlul Bayt Online Quran Academy — online Quran learning and Shia Islamic education for children and adults. Book a free trial class.">
+  <meta name="theme-color" content="#0b3d2e">
+  <title>Ahlul Bayt Online Quran Academy</title>
+  <style>
+    :root{--green:#0b3d2e;--green2:#145b43;--gold:#d6b15e;--cream:#fbf8ef;--ink:#17251f;--muted:#64736b;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:#fff;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    .top{background:var(--green);color:#f8edcf;text-align:center;padding:8px 12px;font:13px Arial,sans-serif;letter-spacing:.3px}
+    header{background:#fff;border-bottom:1px solid #e9e3d4;position:sticky;top:0;z-index:10}
+    nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;color:var(--green);font-weight:bold;line-height:1.2}
+    .brand-mark{width:46px;height:46px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:24px}
+    .brand small{display:block;font:11px Arial,sans-serif;color:#68756d;letter-spacing:1.3px;margin-top:5px}
+    .links{display:flex;align-items:center;gap:22px;font:14px Arial,sans-serif;color:#34463c}
+    .links a:hover{color:#a17a25}.btn{display:inline-block;background:var(--gold);color:#17382b;padding:13px 21px;border-radius:5px;font: bold 14px Arial,sans-serif;border:0;cursor:pointer}
+    .btn.dark{background:var(--green);color:#fff}.btn.outline{background:transparent;border:1px solid var(--gold);color:#fff}
+    .hero{background:linear-gradient(110deg,rgba(5,42,30,.96),rgba(10,66,47,.86)),radial-gradient(circle at 80% 20%,#33785b,#0b3d2e);color:#fff;padding:92px 0 88px;position:relative;overflow:hidden}
+    .hero:after{content:"۞";position:absolute;right:4%;top:0;color:rgba(214,177,94,.12);font-size:360px;line-height:1}
+    .hero-inner{position:relative;z-index:1;max-width:720px}.eyebrow{color:#e4c978;font:12px Arial,sans-serif;letter-spacing:2.4px;text-transform:uppercase}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.1;margin:17px 0 18px;font-weight:normal}
+    .hero p{font:17px/1.8 Arial,sans-serif;color:#e3ece6;max-width:630px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{font:12px Arial,sans-serif;color:#c9d8ce;margin-top:22px}
+    section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.kicker{color:#a17a25;text-transform:uppercase;letter-spacing:2px;font:12px Arial,sans-serif}
+    h2{font-size:clamp(30px,4vw,42px);font-weight:normal;color:var(--green);line-height:1.2;margin:10px 0 12px}
+    .section-head p{color:var(--muted);font:15px/1.8 Arial,sans-serif;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid #e9e5d9;border-radius:9px;padding:25px;background:#fff;box-shadow:0 8px 25px rgba(22,48,35,.04)}
+    .card .symbol{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#f5efdd;color:#9a7627;font-size:22px;margin-bottom:15px}
+    h3{font-size:21px;font-weight:normal;color:var(--green);margin:0 0 8px}.card p{font:14px/1.75 Arial,sans-serif;color:var(--muted);margin:0}
+    .about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .ornament{min-height:330px;border-radius:12px;background:linear-gradient(145deg,#0b3d2e,#1c664a);display:flex;align-items:center;justify-content:center;text-align:center;color:#f1d78e;padding:35px;position:relative;overflow:hidden}
+    .ornament:before,.ornament:after{content:"";position:absolute;border:1px solid rgba(214,177,94,.35);inset:18px;border-radius:8px}
+    .ornament:after{inset:28px}.ornament .arabic{font-size:clamp(34px,5vw,55px);display:block;line-height:1.5}.ornament small{font:12px Arial,sans-serif;letter-spacing:2px;color:#e9dfbf}
+    .about-copy p{font:15px/1.9 Arial,sans-serif;color:var(--muted)}.checks{padding:0;list-style:none;font:14px Arial,sans-serif;color:#34463c}
+    .checks li{padding:7px 0}.checks li:before{content:"✓";color:#a17a25;font-weight:bold;margin-right:10px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{text-align:center;padding:26px 18px}.num{width:42px;height:42px;border-radius:50%;background:var(--green);color:#f5d989;display:grid;place-items:center;margin:0 auto 14px;font:16px Arial,sans-serif}
+    .cta{background:var(--green);color:#fff;text-align:center;padding:65px 0}.cta h2{color:#fff}.cta p{font:15px/1.8 Arial,sans-serif;color:#d9e6dd;max-width:650px;margin:0 auto 25px}
+    .faq{max-width:800px;margin:auto}.faq details{border-bottom:1px solid #e8e3d8;padding:17px 4px}.faq summary{cursor:pointer;color:var(--green);font-size:18px}.faq details p{font:14px/1.8 Arial,sans-serif;color:var(--muted);margin-bottom:0}
+    .contact{background:var(--cream)}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px;align-items:start}
+    .contact-info p{font:14px/1.8 Arial,sans-serif;color:var(--muted)}.contact-box{background:#fff;border:1px solid #e9e3d4;border-radius:9px;padding:25px}
+    label{display:block;font:13px Arial,sans-serif;color:#405248;margin:13px 0 6px}input,select,textarea{width:100%;padding:12px;border:1px solid #dcded6;border-radius:5px;font:14px Arial,sans-serif;background:#fff;color:#17251f}
+    textarea{min-height:95px;resize:vertical}.contact-box .btn{margin-top:16px;width:100%}
+    footer{background:#082d22;color:#d9e6dd;padding:30px 0;text-align:center;font:12px Arial,sans-serif}footer strong{color:#e3c36e;font:normal 19px Georgia,serif}footer p{margin:8px 0 0;color:#b8c9bf}
+    .mobile-cta{display:none}
+    @media(max-width:800px){.links{gap:12px}.links a:not(.btn){display:none}.grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.ornament{min-height:250px}}
+    @media(max-width:520px){nav{min-height:68px}.brand{font-size:14px}.brand-mark{width:40px;height:40px}.links .btn{padding:10px 12px;font-size:12px}.hero{padding:70px 0}.grid{grid-template-columns:1fr}section{padding:58px 0}.hero p{font-size:15px}.mobile-cta{display:block;position:fixed;bottom:12px;left:12px;right:12px;z-index:20;text-align:center;box-shadow:0 5px 20px #0003}footer{padding-bottom:75px}}
+  </style>
+</head>
+<body>
+  <div class="top">ONLINE QURAN LEARNING • CHILDREN & ADULTS • LEARN FROM ANYWHERE</div>
+  <header>
+    <div class="wrap"><nav>
+      <a class="brand" href="#home"><span class="brand-mark">۞</span><span>Ahlul Bayt<small>ONLINE QURAN ACADEMY</small></span></a>
+      <div class="links"><a href="#courses">Courses</a><a href="#about">About</a><a href="#how">How it works</a><a href="#contact" class="btn">Free Trial</a></div>
+    </nav></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap"><div class="hero-inner">
+        <div class="eyebrow">Knowledge • Faith • Guidance</div>
+        <h1>Learn the Holy Quran with confidence.</h1>
+        <p>Build a meaningful connection with the Holy Quran through online lessons, patient guidance and Shia Islamic learning for children and adults.</p>
+        <div class="hero-actions"><a class="btn" href="#contact">Book a Free Trial Class</a><a class="btn outline" href="#courses">Explore Courses</a></div>
+        <div class="hero-note">Flexible online learning • Individual attention • Learn from home</div>
+      </div></div>
+    </section>
+
+    <section id="courses">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Our learning programs</div><h2>Courses for every stage</h2><p>Start with the basics or strengthen your Quran recitation and Islamic knowledge with a learning path suited to your level.</p></div>
+        <div class="grid">
+          <article class="card"><div class="symbol">ا</div><h3>Noorani Qaida</h3><p>Learn Arabic letters, pronunciation, joining rules and the foundations needed to begin Quran reading.</p></article>
+          <article class="card"><div class="symbol">۞</div><h3>Quran Reading (Nazra)</h3><p>Develop fluency and confidence through guided reading practice and regular revision.</p></article>
+          <article class="card"><div class="symbol">۩</div><h3>Quran with Tajweed</h3><p>Understand and practise the rules of Tajweed for more accurate and beautiful recitation.</p></article>
+          <article class="card"><div class="symbol">☾</div><h3>Shia Islamic Studies</h3><p>Age-appropriate learning about Islamic beliefs, teachings and the history of Ahlul Bayt (AS).</p></article>
+          <article class="card"><div class="symbol">♡</div><h3>Daily Duas & Ziyarat</h3><p>Learn selected duas, their meanings and how to include them in everyday life.</p></article>
+          <article class="card"><div class="symbol">✦</div><h3>Quran for Kids & Adults</h3><p>Beginner-friendly lessons with a pace adapted to the learner's age, level and goals.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div class="ornament"><div><span class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span><small>AHLUL BAYT ONLINE QURAN ACADEMY</small></div></div>
+        <div class="about-copy"><div class="kicker">About our academy</div><h2>Faith-centred learning, wherever you are.</h2>
+          <p>Ahlul Bayt Online Quran Academy is designed to make Quran learning accessible to students wherever they live. Our aim is to support learners with clear lessons, consistent practice and a respectful environment rooted in the teachings of the Holy Quran and Ahlul Bayt (AS).</p>
+          <ul class="checks"><li>Online lessons from the comfort of home</li><li>Learning plans for beginners and continuing students</li><li>Quran recitation and Shia Islamic learning</li><li>Classes for children and adults</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Getting started</div><h2>Three simple steps</h2><p>Start your learning journey with a straightforward enrolment process.</p></div>
+        <div class="steps">
+          <div class="step"><div class="num">1</div><h3>Contact the academy</h3><p>Send us your name, age group and the course you are interested in.</p></div>
+          <div class="step"><div class="num">2</div><h3>Arrange a trial</h3><p>Discuss your learning goals and arrange a free introductory class.</p></div>
+          <div class="step"><div class="num">3</div><h3>Begin learning</h3><p>Agree on a suitable schedule and start your online lessons.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap"><div class="kicker">Your journey can begin today</div><h2>Take your first step towards Quran learning.</h2><p>Contact us to ask about courses, class timings and enrolment. We will help you find the right starting point.</p><a class="btn" href="#contact">Request a Free Trial</a></div>
+    </section>
+
+    <section>
+      <div class="wrap"><div class="section-head"><div class="kicker">Helpful information</div><h2>Frequently asked questions</h2></div>
+        <div class="faq">
+          <details><summary>Are classes online?</summary><p>Yes. Lessons are intended to take place online, so students can learn from home using an internet-connected device.</p></details>
+          <details><summary>Who can join the academy?</summary><p>Children and adults can enquire. Course level and lesson plan can be discussed before starting.</p></details>
+          <details><summary>Do I need prior Quran knowledge?</summary><p>No. Beginners can ask about starting with Noorani Qaida. Students with prior experience can enquire about Quran reading or Tajweed.</p></details>
+          <details><summary>How can I ask about fees and timings?</summary><p>Send an enquiry using the form below. The academy can confirm current fees and available class timings directly.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Admissions & enquiries</div><h2>Book your free trial class</h2><p>Share a few details and your enquiry will open in WhatsApp for you to send to the academy.</p></div>
+        <div class="contact-grid">
+          <div class="contact-info"><h3>We would love to hear from you.</h3><p>Ask about course options, class arrangements and enrolment. Please include your time zone if you are outside Pakistan.</p><p><strong>Academy:</strong><br>Ahlul Bayt Online Quran Academy</p><p><strong>Contact:</strong><br>WhatsApp number will be added here.</p><p><strong>Teaching format:</strong><br>Online classes</p></div>
+          <form class="contact-box" id="enquiryForm">
+            <h3>Student enquiry</h3>
+            <label for="student">Student / Parent name</label><input id="student" name="student" required placeholder="Your name">
+            <label for="age">Student age group</label><select id="age" name="age"><option>Child</option><option>Teenager</option><option>Adult</option></select>
+            <label for="course">Course of interest</label><select id="course" name="course"><option>Noorani Qaida</option><option>Quran Reading (Nazra)</option><option>Quran with Tajweed</option><option>Shia Islamic Studies</option><option>Daily Duas & Ziyarat</option><option>Not sure yet</option></select>
+            <label for="country">Country / time zone</label><input id="country" name="country" placeholder="e.g. Pakistan, UK, Canada">
+            <label for="message">Anything else? (optional)</label><textarea id="message" name="message" placeholder="Tell us your preferred days or timings"></textarea>
+            <button class="btn dark" type="submit">Send Enquiry on WhatsApp</button>
+            <p id="formNote" style="font:12px Arial,sans-serif;color:#9a5a20;margin:10px 0 0">Setup needed: add the academy's WhatsApp number in the website file before publishing.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><strong>Ahlul Bayt Online Quran Academy</strong><p>Learn • Recite • Reflect</p><p>© <span id="year"></span> Ahlul Bayt Online Quran Academy. All rights reserved.</p></div></footer>
+  <a class="btn mobile-cta" href="#contact">Book a Free Trial Class</a>
+  <script>
+    // IMPORTANT: Replace the digits below with the academy's WhatsApp number.
+    // Use international format without +, spaces or dashes. Example: 923001234567
+    const ACADEMY_WHATSAPP = "923491277485";
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("enquiryForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      if (!/^\d{10,15}$/.test(ACADEMY_WHATSAPP)) {
+        alert("The academy WhatsApp number has not been added yet. Please contact the website owner to update it.");
+        return;
+      }
+      const data = new FormData(this);
+      const message = [
+        "Assalamu Alaikum. I would like to enquire about Ahlul Bayt Online Quran Academy.",
+        "Name: " + data.get("student"),
+        "Age group: " + data.get("age"),
+        "Course: " + data.get("course"),
+        "Country / time zone: " + (data.get("country") || "Not specified"),
+        "Message: " + (data.get("message") || "No additional message"),
+        "I am interested in a free trial class."
+      ].join("\\n");
+      window.open("https://wa.me/" + ACADEMY_WHATSAPP + "?text=" + encodeURIComponent(message), "_blank");
+    });
+  </script>
+</body>
+</html>
